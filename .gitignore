@@ -1,0 +1,17 @@
+.venv/
+.vscode/*.log
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Local document-generation and rendering workspaces
+.tmp/
+.docx_test_report_work/
+
+# Microsoft Office temporary lock files
+~$*.docx
