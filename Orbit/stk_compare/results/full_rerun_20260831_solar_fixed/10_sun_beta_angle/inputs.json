@@ -1,0 +1,6 @@
+{
+  "orbit_state": "Satellite1 J2000 position and velocity from STK Data Provider",
+  "sun_vector": "STK geocentric J2000 vector reconstructed from providers",
+  "formula": "asin(h_hat dot s_hat), h = r cross v",
+  "step_s": 300.0
+}

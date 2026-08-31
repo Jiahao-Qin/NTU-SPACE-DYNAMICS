@@ -1,0 +1,27 @@
+{
+  "inertia_kg_m2": [
+    10.0,
+    10.0,
+    10.0
+  ],
+  "torque_body_nm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "initial_quaternion_xyzw": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "initial_rate_rad_s": [
+    0.0,
+    0.0,
+    0.017453292519943295
+  ],
+  "stk_spin_rate_rpm": 0.16666666666666666,
+  "duration_s": 600.0,
+  "step_s": 10.0,
+  "stk_reference": "native Spinning attitude profile, dynamically equivalent for spherical inertia and zero torque"
+}

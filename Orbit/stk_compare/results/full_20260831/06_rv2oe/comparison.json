@@ -1,0 +1,20 @@
+{
+  "number": 6,
+  "case_id": "CV-002",
+  "function": "RV2OE",
+  "title": "Position and Velocity to Orbital Elements",
+  "status": "Blocked",
+  "inputs": {},
+  "stk_data_provider_outputs": [],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\06_rv2oe\\error.txt"
+  ],
+  "metrics": {
+    "error_type": "RuntimeError",
+    "error": "Could not find ('argument of perigee',) in STK headers: ['Time (UTCG)', 'Semi-major Axis (km)', 'Eccentricity', 'Inclination (deg)', 'RAAN (deg)', 'Arg of Perigee (deg)', 'True Anomaly (deg)', 'Mean Anomaly (deg)']"
+  },
+  "acceptance": "case must execute without infrastructure or provider error",
+  "note": "Execution was blocked; see error.txt.",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\06_rv2oe\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\06_rv2oe\\comparison.json"
+}

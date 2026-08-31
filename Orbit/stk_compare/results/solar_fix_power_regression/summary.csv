@@ -1,0 +1,2 @@
+No.,Case ID,Function,Status,Primary metrics,Comparison file
+12,SE-005,POWER CONSIDERING THERMAL,Pass,"{""sample_count"": 289, ""initial_temperature_k"": 300.0, ""minimum_temperature_k"": 196.5404401985394, ""maximum_temperature_k"": 370.98233508170136, ""final_temperature_k"": 287.28230481131607, ""initial_power_identity_error_w"": 0.0, ""maximum_electrical_power_w"": 1028.092353125805, ""all_outputs_finite"": true}",E:\MyProject\NTU_Space_Data_Center\stk_compare\results\solar_fix_power_regression\12_power_considering_thermal\comparison.json

@@ -1,0 +1,24 @@
+{
+  "epoch_utc": "2026-08-17T04:00:00+00:00",
+  "position_m": [
+    4505847.527559123,
+    2964199.380962586,
+    4451336.147913055
+  ],
+  "velocity_m_s": [
+    -3200.8868681085864,
+    -3737.2584289669635,
+    5730.83001027209
+  ],
+  "stk_axes": "J2000",
+  "stk_provider_headers": [
+    "Time (UTCG)",
+    "Semi-major Axis (km)",
+    "Eccentricity",
+    "Inclination (deg)",
+    "RAAN (deg)",
+    "Arg of Perigee (deg)",
+    "True Anomaly (deg)",
+    "Mean Anomaly (deg)"
+  ]
+}

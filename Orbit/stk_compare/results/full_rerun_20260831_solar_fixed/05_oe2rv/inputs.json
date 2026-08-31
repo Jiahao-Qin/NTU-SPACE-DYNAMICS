@@ -1,0 +1,14 @@
+{
+  "elements": {
+    "semi_major_axis_m": 7000000.0,
+    "eccentricity": 0.001,
+    "inclination_rad": 1.710422666954443,
+    "raan_rad": 0.6981317007977318,
+    "argument_of_periapsis_rad": 0.5235987755982988,
+    "anomaly_rad": 0.17453292519943295,
+    "epoch": "2026-08-17T04:00:00+00:00"
+  },
+  "anomaly_definition": "SDCTwin true anomaly 10 deg; converted to STK mean anomaly",
+  "stk_axes": "J2000",
+  "units": "m, m/s, rad in SDCTwin; km, km/s, deg in STK provider"
+}

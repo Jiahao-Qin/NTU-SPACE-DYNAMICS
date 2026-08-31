@@ -1,0 +1,66 @@
+Demo: OrbitWiz — A Cognitive Digital Twin for Space Data Center Design and Evaluation
+
+
+videos are available at https://github.com/Markliu225/Demo-                         reaches-space-with-nvidia-h100-gpu-now-operating-in-orbit/,
+OrbitWiz.git.                                                                       November 2025.
+                                                                               [14] Ansys. Ansys Systems Tool Kit (STK). https://www.ansys.com/
+                                                                                    products/missions/ansys-stk, 2026.
+                                                                               [15] NASA. General Mission Analysis Tool (GMAT). https://gmat.atlassian.
+                                                                                    net/wiki/spaces/GW, 2026.
+                                                                               [16] Simon Kassing, Debopam Bhattacherjee, André Baptista Águas,
+                                                                                    Jens Eirik Saethre, and Ankit Singla. Exploring the “Internet from
+                                                                                    space” with Hypatia. In Proceedings of the ACM Internet Measurement
+                                                                                    Conference (IMC), pages 214–229, 2020.
+                                                                               [17] Zeqi Lai, Hewu Li, Yangtao Deng, Qian Wu, Jun Liu, Yuanjie Li, Jihao
+                                                                                    Li, Lixin Liu, Weisen Liu, and Jianping Wu. StarryNet: Empowering
+                                                                                    researchers to evaluate futuristic integrated space and terrestrial net-
+Figure 3: Computing model of OrbitWiz versus mea-                                   works. In 20th USENIX Symposium on Networked Systems Design and
+surements of Qwen2.5-7B on an NVIDIA H200                                           Implementation (NSDI), pages 1309–1324, 2023.
+                                                                               [18] Suvam Basak, Amitangshu Pal, and Debopam Bhattacherjee. LEOCraft:
+                                                                                    Towards designing performant LEO networks. In 2025 USENIX Annual
+References                                                                          Technical Conference (ATC), pages 789–813, 2025.
+ [1] Starcloud. Starcloud-1: The First Satellite with an NVIDIA H100 GPU       [19] Liying Wang, Qirui Liu, Qing Li, Shangguang Wang, Xuanzhe Liu,
+     in Orbit. https://www.starcloud.com/starcloud-1, 2025.                         and Chenren Xu. Demo: Emulating space computing networks with
+ [2] Federal Communications Commission, Space Bureau. Space Bureau                  Rhone. In Proceedings of the 31st Annual International Conference on
+     Accepts for Filing SpaceX’s Application for Orbital Data Centers. Pub-         Mobile Computing and Networking (MobiCom), pages 1239–1241, 2025.
+     lic Notice DA 26-113, ICFS File No. SAT-LOA-20260108-00016, Febru-        [20] NVIDIA. SimReady Asset Specification. https://docs.omniverse.nvidia.
+     ary 2026.                                                                      com/simready/latest/index.html, 2026.
+ [3] Ablimit Aili, Jihwan Choi, Yew Soon Ong, and Yonggang Wen. The de-        [21] NVIDIA.          Omniverse Kit App Streaming Documenta-
+     velopment of carbon-neutral data centres in space. Nature Electronics,         tion.           https://docs.omniverse.nvidia.com/kit/docs/kit-app-
+     8(11):1016–1026, 2025.                                                         template/latest/docs/streaming.html, 2026.
+ [4] Bradley Denby and Brandon Lucia. Orbital edge computing: Nanosatel-
+     lite constellations as a new class of computer system. In Proceedings
+     of the 25th International Conference on Architectural Support for Pro-
+     gramming Languages and Operating Systems (ASPLOS), pages 939–954,
+     2020.
+ [5] Zengshan Yin, Changhao Wu, Chongbin Guo, Yuanchun Li, Mengwei
+     Xu, Weiwei Gao, and Chuanxiu Chi. A comprehensive survey of
+     orbital edge computing: Systems, applications, and algorithms. Chinese
+     Journal of Aeronautics, 38(7):103316, 2025.
+ [6] Gianluca Giuffrida, Luca Fanucci, Gabriele Meoni, Matej Batič, Léonie
+     Buckley, Aubrey Dunne, Chris van Dijk, Marco Esposito, John Hefele,
+     Nathan Vercruyssen, Gianluca Furano, Massimiliano Pastena, and
+     Josef Aschbacher. The Φ-Sat-1 mission: The first on-board deep neural
+     network demonstrator for satellite earth observation. IEEE Transac-
+     tions on Geoscience and Remote Sensing, 60:1–14, 2022.
+ [7] Eric Masanet, Arman Shehabi, Nuoa Lei, Sarah Smith, and Jonathan
+     Koomey. Recalibrating global data center energy-use estimates. Sci-
+     ence, 367(6481):984–986, 2020.
+ [8] International Energy Agency. Energy and AI. Technical report, IEA,
+     Paris, 2025. https://www.iea.org/reports/energy-and-ai.
+ [9] Zhiwei Cao, Xin Zhou, Han Hu, Zhi Wang, and Yonggang Wen. Toward
+     a systematic survey for carbon neutral data centers. IEEE Communi-
+     cations Surveys & Tutorials, 24(2):895–936, 2022.
+[10] Khosrow Ebrahimi, Gerard F. Jones, and Amy S. Fleischer. A review
+     of data center cooling technology, operating conditions and the cor-
+     responding low-grade waste heat recovery opportunities. Renewable
+     and Sustainable Energy Reviews, 31:622–638, 2014.
+[11] NVIDIA. ‘accelerate everything,’ NVIDIA CEO says ahead of COM-
+     PUTEX. NVIDIA Blog, June 2024. Accessed Aug. 2026.
+[12] Lorrie A. Davis and Lucien Filip. How long does it take to develop and
+     launch government satellite systems? Technical Report ATR-2015-
+     00535, The Aerospace Corporation, El Segundo, CA, March 2015.
+[13] Data Center Dynamics.           Starcloud-1 satellite reaches space,
+     with Nvidia H100 GPU now operating in orbit.                     https:
+     //www.datacenterdynamics.com/en/news/starcloud-1-satellite-
+

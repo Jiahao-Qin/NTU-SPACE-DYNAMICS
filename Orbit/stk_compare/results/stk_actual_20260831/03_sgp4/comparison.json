@@ -1,0 +1,37 @@
+{
+  "number": 3,
+  "case_id": "OD-003",
+  "function": "SGP4",
+  "title": "SGP4 TLE Propagation",
+  "status": "Pass",
+  "inputs": {
+    "scenario": "Scenario6",
+    "epoch_utc": "2026-08-17T04:00:00+00:00",
+    "stop_utc": "2026-08-18T04:00:00+00:00",
+    "step_s": 60.0,
+    "tle_line_1": "1 99999U 26001A   26229.16666667  .00000000  00000-0  00000-0 0  9999",
+    "tle_line_2": "2 99999  51.6000  40.0000 0005000  30.0000  10.0000 15.50000000    14",
+    "gravity_constants": "WGS-72 SGP4",
+    "output_frame": "TEME of date"
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\03_sgp4\\stk\\teme_state.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\03_sgp4\\sdtwin\\teme_state.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\03_sgp4\\inputs\\test.tle"
+  ],
+  "metrics": {
+    "sample_count": 1441,
+    "max_position_error_m": 0.0008473197365534282,
+    "rms_position_error_m": 0.0004990862546676722,
+    "final_position_error_m": 0.0004972946805414339,
+    "max_velocity_error_m_s": 0.0008149487094023874,
+    "rms_velocity_error_m_s": 0.0004972379766712145,
+    "final_velocity_error_m_s": 0.0005701289418173145
+  },
+  "acceptance": "max position error <= 1 m and max velocity error <= 0.001 m/s",
+  "note": "",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\03_sgp4\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\03_sgp4\\comparison.json"
+}

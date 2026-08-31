@@ -1,0 +1,17 @@
+{
+  "irradiance_source": "STK illumination percentage multiplied by inverse-square solar irradiance",
+  "incidence_cosine": 1.0,
+  "initial_temperature_k": 300.0,
+  "panel": {
+    "area_m2": 2.0,
+    "efficiency_reference": 0.3,
+    "temperature_reference_k": 298.15,
+    "efficiency_temperature_coefficient_per_k": -0.004,
+    "absorptivity": 0.9,
+    "emissivity": 0.85,
+    "radiating_area_m2": 2.0,
+    "heat_capacity_j_k": 5000.0,
+    "space_temperature_k": 3.0
+  },
+  "model_boundary": "STK 11.2 supplies illumination; SDCTwin uniquely integrates the one-node thermal balance"
+}

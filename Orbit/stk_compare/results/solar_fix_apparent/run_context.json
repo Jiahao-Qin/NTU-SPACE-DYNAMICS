@@ -1,0 +1,24 @@
+{
+  "run_id": "solar_fix_apparent",
+  "created_utc": "2026-08-31T05:59:08.477540+00:00",
+  "stk_version": "STK v11.2.0",
+  "stk_connect_host": "127.0.0.1",
+  "stk_connect_port": 5001,
+  "scenario": "Scenario6",
+  "scenario_file": "E:\\MyProject\\NTU_Space_Data_Center\\STKFile\\Scenario6.sc",
+  "scenario_start_utc": "2026-08-17T04:00:00+00:00",
+  "scenario_stop_utc": "2026-08-18T04:00:00+00:00",
+  "preexisting_satellites": "/Scenario/Scenario6/Satellite/Satellite1 /Scenario/Scenario6/Satellite/Satellite2 /Scenario/Scenario6/Satellite/Satellite3",
+  "selected_cases": [
+    "SE-004"
+  ],
+  "stk_started_by_suite": false,
+  "scenario_created_by_suite": false,
+  "scenario_saved_by_suite": false,
+  "control_method": "Python socket to STK Connect; Data Provider exports via ReportCreate Type Export",
+  "counts": {
+    "Pass": 1,
+    "Fail": 0,
+    "Blocked": 0
+  }
+}

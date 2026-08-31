@@ -1,0 +1,8 @@
+Unload / */Satellite/SDC_EULERDYN
+New / */Satellite SDC_EULERDYN NoDefault
+SetState */Satellite/SDC_EULERDYN Cartesian TwoBody "17 Aug 2026 04:00:00.000" "17 Aug 2026 04:10:00.000" 10 ICRF "17 Aug 2026 04:00:00.000" 4505.84752755912 2964.19938096259 4451.33614791305 -3.20088686810859 -3.73725842896696 5.73083001027209
+SetAttitude */Satellite/SDC_EULERDYN Profile Spinning Inertial PR 0 0 Body Axis 0 0 1 0.166666666666667 0.0 "17 Aug 2026 04:00:00.000"
+ReportCreate */Satellite/SDC_EULERDYN Type Export Style "Attitude Quaternions" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\stk_actual_20260831\10_eulerdynamics\stk\attitude_quaternions.csv" TimePeriod "17 Aug 2026 04:00:00.000" "17 Aug 2026 04:10:00.000" TimeStep 10
+ReportCreate */Satellite/SDC_EULERDYN Type Export Style "Euler Angles" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\stk_actual_20260831\10_eulerdynamics\stk\euler_angles.csv" TimePeriod "17 Aug 2026 04:00:00.000" "17 Aug 2026 04:10:00.000" TimeStep 10
+ReportCreate */Satellite/SDC_EULERDYN Type Export Style "Yaw Pitch Roll" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\stk_actual_20260831\10_eulerdynamics\stk\yaw_pitch_roll.csv" TimePeriod "17 Aug 2026 04:00:00.000" "17 Aug 2026 04:10:00.000" TimeStep 10
+Unload / */Satellite/SDC_EULERDYN

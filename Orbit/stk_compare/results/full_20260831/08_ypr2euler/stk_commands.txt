@@ -1,0 +1,8 @@
+Unload / */Satellite/SDC_YPR2EULER
+New / */Satellite SDC_YPR2EULER NoDefault
+SetState */Satellite/SDC_YPR2EULER Cartesian TwoBody "17 Aug 2026 04:00:00.000" "17 Aug 2026 04:01:00.000" 60 ICRF "17 Aug 2026 04:00:00.000" 4505.84752755912 2964.19938096259 4451.33614791305 -3.20088686810859 -3.73725842896696 5.73083001027209
+SetAttitude */Satellite/SDC_YPR2EULER Profile InertFix YPR 20 -10 5 YPR
+ReportCreate */Satellite/SDC_YPR2EULER Type Export Style "Attitude Quaternions" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_20260831\08_ypr2euler\stk\attitude_quaternions.csv" TimePeriod "17 Aug 2026 04:00:00.000" "17 Aug 2026 04:00:00.000" TimeStep 60
+ReportCreate */Satellite/SDC_YPR2EULER Type Export Style "Euler Angles" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_20260831\08_ypr2euler\stk\euler_angles.csv" TimePeriod "17 Aug 2026 04:00:00.000" "17 Aug 2026 04:00:00.000" TimeStep 60
+ReportCreate */Satellite/SDC_YPR2EULER Type Export Style "Yaw Pitch Roll" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_20260831\08_ypr2euler\stk\yaw_pitch_roll.csv" TimePeriod "17 Aug 2026 04:00:00.000" "17 Aug 2026 04:00:00.000" TimeStep 60
+Unload / */Satellite/SDC_YPR2EULER

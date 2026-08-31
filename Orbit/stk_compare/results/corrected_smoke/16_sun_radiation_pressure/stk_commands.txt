@@ -1,0 +1,26 @@
+Unload / */Satellite/SDC_SRP_OFF
+New / */Satellite SDC_SRP_OFF NoDefault
+SetState */Satellite/SDC_SRP_OFF Cartesian HPOP "17 Aug 2026 04:20:00.000" "17 Aug 2026 04:21:00.000" 60 ICRF "17 Aug 2026 04:20:00.000" -1627.90852171123 -2525.72837655725 6321.44217808159 -5.55126245373445 -4.09699392633654 -3.05820933486303
+HPOP */Satellite/SDC_SRP_OFF Force Gravity "C:\Program Files\AGI\STK 11\STKData\CentralBodies\Earth\EGM2008.grv" 70 70
+HPOP */Satellite/SDC_SRP_OFF Drag Off
+HPOP */Satellite/SDC_SRP_OFF Force ThirdBodyGravity Sun On JPLDEFile
+HPOP */Satellite/SDC_SRP_OFF Force ThirdBodyGravity Moon On JPLDEFile
+HPOP */Satellite/SDC_SRP_OFF Options IncludeRelAccel On
+HPOP */Satellite/SDC_SRP_OFF Force SRP Off
+Propagate */Satellite/SDC_SRP_OFF "17 Aug 2026 04:20:00.000" "17 Aug 2026 04:21:00.000"
+ReportCreate */Satellite/SDC_SRP_OFF Type Export Style "J2000 Acceleration" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\corrected_smoke\16_sun_radiation_pressure\stk\off_j2000_acceleration.csv" TimePeriod "17 Aug 2026 04:20:00.000" "17 Aug 2026 04:20:00.000" TimeStep 60
+Unload / */Satellite/SDC_SRP_ON
+New / */Satellite SDC_SRP_ON NoDefault
+SetState */Satellite/SDC_SRP_ON Cartesian HPOP "17 Aug 2026 04:20:00.000" "17 Aug 2026 04:21:00.000" 60 ICRF "17 Aug 2026 04:20:00.000" -1627.90852171123 -2525.72837655725 6321.44217808159 -5.55126245373445 -4.09699392633654 -3.05820933486303
+HPOP */Satellite/SDC_SRP_ON Force Gravity "C:\Program Files\AGI\STK 11\STKData\CentralBodies\Earth\EGM2008.grv" 70 70
+HPOP */Satellite/SDC_SRP_ON Drag Off
+HPOP */Satellite/SDC_SRP_ON Force ThirdBodyGravity Sun On JPLDEFile
+HPOP */Satellite/SDC_SRP_ON Force ThirdBodyGravity Moon On JPLDEFile
+HPOP */Satellite/SDC_SRP_ON Options IncludeRelAccel On
+HPOP */Satellite/SDC_SRP_ON Force SRP On Model Spherical 1.3 0.02 ShadowModel DualCone BoundaryMitigation On
+Propagate */Satellite/SDC_SRP_ON "17 Aug 2026 04:20:00.000" "17 Aug 2026 04:21:00.000"
+ReportCreate */Satellite/SDC_SRP_ON Type Export Style "J2000 Acceleration" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\corrected_smoke\16_sun_radiation_pressure\stk\on_j2000_acceleration.csv" TimePeriod "17 Aug 2026 04:20:00.000" "17 Aug 2026 04:20:00.000" TimeStep 60
+ReportCreate */Satellite/SDC_SRP_ON Type Export Style "J2000 Position Velocity" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\corrected_smoke\16_sun_radiation_pressure\stk\on_j2000_state.csv" TimePeriod "17 Aug 2026 04:20:00.000" "17 Aug 2026 04:20:00.000" TimeStep 60
+ReportCreate */Satellite/SDC_SRP_ON Type Export Style "Sun Vector J2000" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\corrected_smoke\16_sun_radiation_pressure\stk\on_sun_vector_j2000.csv" TimePeriod "17 Aug 2026 04:20:00.000" "17 Aug 2026 04:20:00.000" TimeStep 60
+Unload / */Satellite/SDC_SRP_ON
+Unload / */Satellite/SDC_SRP_OFF

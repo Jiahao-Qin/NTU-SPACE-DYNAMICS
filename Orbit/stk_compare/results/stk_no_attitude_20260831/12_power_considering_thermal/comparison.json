@@ -1,0 +1,46 @@
+{
+  "number": 12,
+  "case_id": "SE-005",
+  "function": "POWER CONSIDERING THERMAL",
+  "title": "Solar Power with Thermal Effects",
+  "status": "Pass",
+  "inputs": {
+    "irradiance_source": "STK illumination percentage multiplied by inverse-square solar irradiance",
+    "incidence_cosine": 1.0,
+    "initial_temperature_k": 300.0,
+    "panel": {
+      "area_m2": 2.0,
+      "efficiency_reference": 0.3,
+      "temperature_reference_k": 298.15,
+      "efficiency_temperature_coefficient_per_k": -0.004,
+      "absorptivity": 0.9,
+      "emissivity": 0.85,
+      "radiating_area_m2": 2.0,
+      "heat_capacity_j_k": 5000.0,
+      "space_temperature_k": 3.0
+    },
+    "model_boundary": "STK 11.2 supplies illumination; SDCTwin uniquely integrates the one-node thermal balance"
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\12_power_considering_thermal\\stk\\satellite_j2000.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\12_power_considering_thermal\\stk\\sun_vector_j2000.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\12_power_considering_thermal\\stk\\solar_intensity.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\12_power_considering_thermal\\sdtwin\\thermal_power.csv"
+  ],
+  "metrics": {
+    "sample_count": 289,
+    "initial_temperature_k": 300.0,
+    "minimum_temperature_k": 196.54009214899574,
+    "maximum_temperature_k": 370.9780161817368,
+    "final_temperature_k": 287.28649776916615,
+    "initial_power_identity_error_w": 0.0,
+    "maximum_electrical_power_w": 1028.1298743979812,
+    "all_outputs_finite": true
+  },
+  "acceptance": "STK-fed boundary data, exact initial power identity, positive finite temperature and power",
+  "note": "STK 11.2 has no equivalent transient one-node thermal Data Provider. This is a hybrid validation: STK is the real irradiance/eclipse source; thermal integration is checked by physical identities and boundedness, not claimed as a native STK temperature comparison.",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\12_power_considering_thermal\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\12_power_considering_thermal\\comparison.json"
+}

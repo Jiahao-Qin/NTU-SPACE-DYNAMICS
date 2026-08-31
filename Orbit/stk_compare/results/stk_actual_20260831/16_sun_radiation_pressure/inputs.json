@@ -1,0 +1,10 @@
+{
+  "epoch_utc": "2026-08-17T04:20:00+00:00",
+  "stk_method": "difference of matched HPOP acceleration providers with spherical SRP on/off",
+  "target_area_to_mass_m2_kg": 0.02,
+  "provider_amplification_area_to_mass_m2_kg": 9999.0,
+  "provider_amplification_reason": "six-decimal acceleration CSV quantization; normalized linearly back to target A/m",
+  "reflectivity_coefficient": 1.3,
+  "shadow_model": "STK DualCone; SDCTwin conical visible-disc fraction",
+  "sun_direction": "STK J2000 Sun Vector provider"
+}

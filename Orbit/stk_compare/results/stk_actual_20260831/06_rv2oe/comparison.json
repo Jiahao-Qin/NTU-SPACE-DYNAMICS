@@ -1,0 +1,50 @@
+{
+  "number": 6,
+  "case_id": "CV-002",
+  "function": "RV2OE",
+  "title": "Position and Velocity to Orbital Elements",
+  "status": "Pass",
+  "inputs": {
+    "epoch_utc": "2026-08-17T04:00:00+00:00",
+    "position_m": [
+      4505847.527559123,
+      2964199.380962586,
+      4451336.147913055
+    ],
+    "velocity_m_s": [
+      -3200.8868681085864,
+      -3737.2584289669635,
+      5730.83001027209
+    ],
+    "stk_axes": "J2000",
+    "stk_provider_headers": [
+      "Time (UTCG)",
+      "Semi-major Axis (km)",
+      "Eccentricity",
+      "Inclination (deg)",
+      "RAAN (deg)",
+      "Arg of Perigee (deg)",
+      "True Anomaly (deg)",
+      "Mean Anomaly (deg)"
+    ]
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\06_rv2oe\\stk\\j2000_input_state.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\06_rv2oe\\stk\\classical_elements.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\06_rv2oe\\sdtwin\\classical_elements.csv"
+  ],
+  "metrics": {
+    "semi_major_axis_error_m": 0.005000000783184078,
+    "eccentricity_error": 1.7499023063916042e-16,
+    "inclination_error_deg": 0.0,
+    "raan_error_deg": 0.0,
+    "argument_of_periapsis_error_deg": 5.4853899200679734e-12,
+    "true_anomaly_error_deg": 5.5138116294983774e-12
+  },
+  "acceptance": "a <= 0.01 m, e <= 1e-10, each nonsingular angle <= 1e-8 deg",
+  "note": "",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\06_rv2oe\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\06_rv2oe\\comparison.json"
+}

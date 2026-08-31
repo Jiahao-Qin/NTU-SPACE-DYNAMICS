@@ -1,0 +1,38 @@
+{
+  "number": 13,
+  "case_id": "SE-003",
+  "function": "SUN BETA ANGLE",
+  "title": "Sun Beta-Angle Calculation",
+  "status": "Pass",
+  "inputs": {
+    "orbit_state": "Satellite1 J2000 position and velocity from STK Data Provider",
+    "sun_vector": "STK geocentric J2000 vector reconstructed from providers",
+    "formula": "asin(h_hat dot s_hat), h = r cross v",
+    "step_s": 300.0
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\13_sun_beta_angle\\stk\\satellite_j2000.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\13_sun_beta_angle\\stk\\sun_vector_j2000.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\13_sun_beta_angle\\stk\\beta_angle.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\13_sun_beta_angle\\sdtwin\\beta_angle.csv"
+  ],
+  "metrics": {
+    "sample_count": 289,
+    "max_absolute_error_deg": 0.0005032030276836963,
+    "rms_error_deg": 0.0002948615663564868,
+    "stk_beta_range_deg": [
+      -34.662,
+      -34.548
+    ],
+    "sdtwin_beta_range_deg": [
+      -34.66219438977301,
+      -34.54791332013008
+    ]
+  },
+  "acceptance": "max signed beta-angle error <= 0.01 deg",
+  "note": "",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\13_sun_beta_angle\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\13_sun_beta_angle\\comparison.json"
+}

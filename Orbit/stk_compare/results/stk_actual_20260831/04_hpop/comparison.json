@@ -1,0 +1,49 @@
+{
+  "number": 4,
+  "case_id": "OD-004",
+  "function": "HPOP",
+  "title": "High-Precision Orbit Propagation",
+  "status": "Pass",
+  "inputs": {
+    "scenario": "Scenario6 (already open; not recreated or saved)",
+    "epoch_utc": "2026-08-17T04:00:00+00:00",
+    "stop_utc": "2026-08-18T04:00:00+00:00",
+    "output_step_s": 60.0,
+    "initial_elements": {
+      "semi_major_axis_m": 7000000.0,
+      "eccentricity": 0.001,
+      "inclination_rad": 1.710422666954443,
+      "raan_rad": 0.6981317007977318,
+      "argument_of_periapsis_rad": 0.5235987755982988,
+      "anomaly_rad": 0.17453292519943295,
+      "epoch": "2026-08-17T04:00:00+00:00"
+    },
+    "stk_axes": "ICRF / Inertial Position Velocity provider",
+    "sdtwin_frame_label": "GCRS (axes aligned with ICRF)",
+    "stk_propagator": "HPOP",
+    "sdtwin_propagator": "HighPrecisionPropagator",
+    "stk_integrator": "RKF7(8), relative error tolerance 1e-13, maximum integration step 60 s, fixed ephemeris reporting enabled",
+    "sdtwin_integrator": "DOP853, relative tolerance 1e-11, maximum integration step 60 s",
+    "ephemeris_output_step_s": 60.0
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\04_hpop\\stk\\state.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\04_hpop\\stk\\propagator_inputs.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\04_hpop\\sdtwin\\state.csv"
+  ],
+  "metrics": {
+    "sample_count": 1441,
+    "max_position_error_m": 4.613373774851378,
+    "rms_position_error_m": 2.6469244711763635,
+    "final_position_error_m": 4.613373774851378,
+    "max_velocity_error_m_s": 0.0053501938871336925,
+    "rms_velocity_error_m_s": 0.0028776998832678235,
+    "final_velocity_error_m_s": 0.004997347805012892
+  },
+  "acceptance": "max position error <= 1000 m and max velocity error <= 1 m/s",
+  "note": "STK HPOP uses its installed EGM2008.grv and JPL planetary ephemeris; SDCTwin uses the bundled EGM2008 coefficients and Astropy offline ephemeris.",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\04_hpop\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\04_hpop\\comparison.json"
+}

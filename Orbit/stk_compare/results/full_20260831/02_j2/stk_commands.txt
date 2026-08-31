@@ -1,0 +1,5 @@
+Unload / */Satellite/SDC_J2
+New / */Satellite SDC_J2 NoDefault
+SetState */Satellite/SDC_J2 Cartesian J2Perturbation "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" 30 ICRF "17 Aug 2026 04:00:00.000" 4505.84752755912 2964.19938096259 4451.33614791305 -3.20088686810859 -3.73725842896696 5.73083001027209
+ReportCreate */Satellite/SDC_J2 Type Export Style "Inertial Position Velocity" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_20260831\02_j2\stk\state.csv" TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" TimeStep 30
+Unload / */Satellite/SDC_J2

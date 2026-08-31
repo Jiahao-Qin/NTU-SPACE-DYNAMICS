@@ -1,0 +1,16 @@
+Unload / */Satellite/SDC_J2
+New / */Satellite SDC_J2 NoDefault
+SetState */Satellite/SDC_J2 Cartesian HPOP "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" 30 ICRF "17 Aug 2026 04:00:00.000" 4505.84752755912 2964.19938096259 4451.33614791305 -3.20088686810859 -3.73725842896696 5.73083001027209
+HPOP */Satellite/SDC_J2 Force Gravity "C:\Program Files\AGI\STK 11\STKData\CentralBodies\Earth\WGS84.grv" 2 0
+HPOP */Satellite/SDC_J2 Drag Off
+HPOP */Satellite/SDC_J2 Force ThirdBodyGravity Sun Off Internal
+HPOP */Satellite/SDC_J2 Force ThirdBodyGravity Moon Off Internal
+HPOP */Satellite/SDC_J2 Force SRP Off
+HPOP */Satellite/SDC_J2 Force SolidTides Off
+HPOP */Satellite/SDC_J2 Force OceanTides Off
+HPOP */Satellite/SDC_J2 Force UseGravitySecularVariations Off
+HPOP */Satellite/SDC_J2 Options IncludeRelAccel Off
+Propagate */Satellite/SDC_J2 "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000"
+ReportCreate */Satellite/SDC_J2 Type Export Style "Inertial Position Velocity" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\20260831T041941Z\02_j2\stk\state.csv" TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" TimeStep 30
+ReportCreate */Satellite/SDC_J2 Type Export Style "Propagator Inputs" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\20260831T041941Z\02_j2\stk\propagator_inputs.csv"
+Unload / */Satellite/SDC_J2

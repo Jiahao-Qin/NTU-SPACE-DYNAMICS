@@ -1,0 +1,16 @@
+Unload / */Satellite/SDC_HPOP
+New / */Satellite SDC_HPOP NoDefault
+SetState */Satellite/SDC_HPOP Cartesian HPOP "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" 60 ICRF "17 Aug 2026 04:00:00.000" 4505.84752755912 2964.19938096259 4451.33614791305 -3.20088686810859 -3.73725842896696 5.73083001027209
+HPOP */Satellite/SDC_HPOP Force Gravity "C:\Program Files\AGI\STK 11\STKData\CentralBodies\Earth\EGM2008.grv" 70 70
+HPOP */Satellite/SDC_HPOP Drag Off
+HPOP */Satellite/SDC_HPOP Force ThirdBodyGravity Sun On JPLDEFile
+HPOP */Satellite/SDC_HPOP Force ThirdBodyGravity Moon On JPLDEFile
+HPOP */Satellite/SDC_HPOP Options IncludeRelAccel On
+HPOP */Satellite/SDC_HPOP Integrator IntegMethod RKF78 StepControl RelativeError 1.0e-13
+HPOP */Satellite/SDC_HPOP Integrator MaxStepSize 60
+HPOP */Satellite/SDC_HPOP Integrator ReportOnFixedStep On
+HPOP */Satellite/SDC_HPOP Force SRP Off
+Propagate */Satellite/SDC_HPOP "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000"
+ReportCreate */Satellite/SDC_HPOP Type Export Style "Propagator Inputs" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_rerun_20260831_solar_fixed\04_hpop\stk\propagator_inputs.csv"
+ReportCreate */Satellite/SDC_HPOP Type Export Style "Inertial Position Velocity" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_rerun_20260831_solar_fixed\04_hpop\stk\state.csv" TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" TimeStep 60
+Unload / */Satellite/SDC_HPOP

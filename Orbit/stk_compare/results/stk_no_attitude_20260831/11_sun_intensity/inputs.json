@@ -1,0 +1,8 @@
+{
+  "satellite": "Satellite1",
+  "step_s": 300.0,
+  "solar_constant_sdtwin_w_m2": 1361.0,
+  "distance_scaling": "inverse square",
+  "eclipse_model_sdtwin": "conical visible-disc fraction",
+  "stk_provider": "Solar Intensity (illumination percentage, 0 to 100)"
+}

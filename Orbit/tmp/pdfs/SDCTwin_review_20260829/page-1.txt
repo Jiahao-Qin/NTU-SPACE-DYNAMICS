@@ -1,0 +1,111 @@
+Demo: OrbitWiz — A Cognitive Digital Twin for Space
+       Data Center Design and Evaluation
+                     Xiyuan Liu† , Qingang Zhang† , Jiahao Qin† , Yonggang Wen†∗
+                                     † Nanyang Technological University, Singapore
+
+
+Abstract                                                         integration requirements, forcing the satellite platform
+The cycle for designing and evaluating a space data center       to adapt accordingly. The timescale mismatch calls for
+(SDC) is significantly longer than that of the GPU. To solve     rapid iterative design that jointly optimize system-level
+the cycle mismatch problem, we present the OrbitWiz, which       performance. The coupled multiphysics simulation provides
+enables fast iterative design of SDC utilizing multiphysics      a practical means for the iterative design [13].
+simulation. First, OrbitWiz allows users to assemble an SDC
+                                                                 Table 1: Capability comparison of established simu-
+from its component library and flexibly configure the design
+                                                                 lators. The ✓ stands for supported. The ◦ stands for
+variables, such as orbit parameters, mechanical structure,
+                                                                 partial supported. The – stands for absent.
+GPU payloads, and radiator coatings. Then, the OrbitWiz
+simulates on-orbit operation of the SDC using the system         Simulator            Computing               Power           Thermal     Communication        Orbit        Hot reload
+dynamic model, which considers coupled effects of orbit          STK [14]                 –               solar array only      –         link budget only      ✓                ✓
+                                                                 GMAT [15]                –                       –             –       contact windows only    ✓                –
+dynamics, power, communication, computing, and thermal           Hypatia [16]
+                                                                 StarryNet [17]
+                                                                                          –
+                                                                                  CPU containers only
+                                                                                                                  –
+                                                                                                        coarse energy model
+                                                                                                                                –
+                                                                                                                                –
+                                                                                                                                                  ✓
+                                                                                                                                                  ✓
+                                                                                                                                                                ✓
+                                                                                                                                                                ✓
+                                                                                                                                                                                 –
+                                                                                                                                                                        failure events only
+behavior. The coupled system dynamic model is validated          LEOCraft [18]
+                                                                 COTE [4]
+                                                                                          –
+                                                                                          ✓                      ✓
+                                                                                                                  –             –
+                                                                                                                                –
+                                                                                                                                                  ✓
+                                                                                                                                           downlink only
+                                                                                                                                                                ✓
+                                                                                                                                                                ✓
+                                                                                                                                                                                 –
+                                                                                                                                                                                 –
+against multiple established domain-specific simulators, and     Rhone [19]
+                                                                 OrbitWiz
+                                                                                          ✓
+                                                                                          ✓
+                                                                                                                 ✓
+                                                                                                                 ✓
+                                                                                                                                ✓
+                                                                                                                                ✓
+                                                                                                                                                  ✓
+                                                                                                                                                  ✓
+                                                                                                                                                                ✓
+                                                                                                                                                                ✓
+                                                                                                                                                                       workload control only
+                                                                                                                                                                                 ✓
+shows small discrepancy. The comparison between multiple
+SDC configurations further reveal the effects of multiphysics       Established simulators for satellite and space-system anal-
+coupling, and highlights the necessity for system-level itera-   ysis are summarized in Table 1. To the best of our knowl-
+tive design and evaluation.                                      edge, no existing simulator supports high-fidelity system-
+                                                                 level simulation of SDC on-orbit operations while capturing
+Keywords                                                         the critical coupled multiphysics. STK [14] and GMAT [15]
+Space Data Center, On-orbit Computing, Digital Twin              model orbital dynamics and the space environment, but nei-
+                                                                 ther considers the computing payload onboard. Hypatia [16],
+1    Introduction                                                StarryNet [17], and LEOCraft [18] treat each satellite as a net-
+                                                                 work node and do not model its power or thermal. COTE [4]
+Two trends are driving the development of space data cen-
+                                                                 and Rhone [19] go further and model computing and power,
+ters (SDCs) [1, 2]. In space, the data generation rates of the
+                                                                 but COTE has no thermal model and Rhone builds its models
+Earth observation satellites are exceeding the satellite-to-
+                                                                 from measurements of existing satellites and chips. Neither
+ground downlink capacity, increasing demands for on-orbit
+                                                                 supports hot reload, so a component change always requires
+processing [3–6]. On Earth, rapidly growing demand for
+                                                                 restarting the simulation.
+LLM inference are straining power grids and cooling-water
+                                                                    In this demo, we present OrbitWiz, which is a cognitive
+resources, increasing the requirements for space-based com-
+                                                                 digital twin for SDC design and evaluation. OrbitWiz pro-
+puting [7–10]. The SDC is a space-based platform that in-
+                                                                 vides a library of major SDC components, including satellite
+tegrates computing, storage, and networking resources to
+                                                                 platform structures, GPUs, solar arrays, radiators, and bat-
+serve workloads in space or on Earth [3]. Multiple satel-
+                                                                 teries. Each component is represented as a simulation-ready
+lites are connected by optical inter-satellite links to form a
+                                                                 (SimReady) asset with geometric and physical attributes [20],
+distributed space AI infrastructure [1, 2].
+                                                                 allowing users to assemble an SDC satellite in an interac-
+   While SDCs may eliminate terrestrial constraints, they
+                                                                 tive 3D interface. From the resulting configuration, OrbitWiz
+introduce new engineering challenges, notably the refresh
+                                                                 automatically constructs a high-fidelity multiphysics sys-
+of GPUs. Driven by continued advances in semiconductor
+                                                                 tem dynamic model coupling orbital dynamics with power,
+technology, GPU capabilities evolve on a timescale of
+                                                                 thermal, computing, and communication behaviors. It then
+months [11], whereas satellite platforms require years to
+                                                                 simulates the on-orbit operation status of the SDC and eval-
+design, manufacture, and launch [12]. Successive GPU
+                                                                 uates its behavior. By modifying properties of components
+generations may impose different power, thermal, and
+                                                                 and repeating simulation, users can iteratively refine the
+*Corresponding author.                                           SDC design.
+

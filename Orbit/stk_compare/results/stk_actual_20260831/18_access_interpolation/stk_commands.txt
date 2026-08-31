@@ -1,0 +1,12 @@
+Unload / */Satellite/SDC_ACCESS_INT
+New / */Satellite SDC_ACCESS_INT NoDefault
+SetState */Satellite/SDC_ACCESS_INT Cartesian TwoBody "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" 60 ICRF "17 Aug 2026 04:00:00.000" 4505.84752755912 2964.19938096259 4451.33614791305 -3.20088686810859 -3.73725842896696 5.73083001027209
+Unload / */Facility/SDC_GROUND
+New / */Facility SDC_GROUND NoDefault
+SetPosition */Facility/SDC_GROUND Geodetic 1.3521 103.8198 0.0
+SetConstraint */Facility/SDC_GROUND ElevationAngle Min 10.0
+Access */Satellite/SDC_ACCESS_INT */Facility/SDC_GROUND TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" MaxStepSize 60 MinStepSize 0.01 TimeConvergence 0.01 EventsBasedOnSamples Off Mode Transpond AberrationType None
+ReportCreate */Satellite/SDC_ACCESS_INT Type Export Style "Access" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\stk_actual_20260831\18_access_interpolation\stk\access_intervals.csv" AccessObject */Facility/SDC_GROUND
+ReportCreate */Satellite/SDC_ACCESS_INT Type Export Style "AER" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\stk_actual_20260831\18_access_interpolation\stk\aer_during_access.csv" TimePeriod UseAccessTimes TimeStep 10 AccessObject */Facility/SDC_GROUND
+Unload / */Facility/SDC_GROUND
+Unload / */Satellite/SDC_ACCESS_INT

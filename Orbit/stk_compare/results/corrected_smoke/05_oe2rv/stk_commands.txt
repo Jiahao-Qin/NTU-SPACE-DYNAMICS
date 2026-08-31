@@ -1,0 +1,5 @@
+Unload / */Satellite/SDC_OE2RV
+New / */Satellite SDC_OE2RV NoDefault
+SetState */Satellite/SDC_OE2RV Classical TwoBody "17 Aug 2026 04:00:00.000" "17 Aug 2026 04:01:00.000" 60 J2000 "17 Aug 2026 04:00:00.000" 7000 0.001 98 30 40 9.98011607229104
+ReportCreate */Satellite/SDC_OE2RV Type Export Style "J2000 Position Velocity" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\corrected_smoke\05_oe2rv\stk\j2000_state.csv" TimePeriod "17 Aug 2026 04:00:00.000" "17 Aug 2026 04:00:00.000" TimeStep 60
+Unload / */Satellite/SDC_OE2RV

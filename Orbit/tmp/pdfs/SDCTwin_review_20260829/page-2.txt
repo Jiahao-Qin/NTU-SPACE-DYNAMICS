@@ -1,0 +1,48 @@
+2   System Overview                                                enabling rapid iterative evaluation of SDC configurations.
+Figure 1 shows the architecture of OrbitWiz, which con-            An intuitive user interface (UI) is built based on the RTX-
+sists of utility, service, application modules, and a 3D asset     rendered frames and WebRTC stream [21]. The UI enables
+database. The NVIDIA Omniverse [21] is utilized for basic          users to configure the system dynamic model and check the
+functions, including modular asset management, real-time           results easily.
+rendering, and interactive visualization.
+
+
+
+
+                                                                    Figure 2: Comparison of different GPUs in OrbitWiz
+                                                                      The application module provides an intuitive interface
+                                                                   for comparing the performance of multiple SDC configu-
+                                                                   rations. Built-in metrics at the constellation, satellite, and
+                                                                   task levels include harvested energy, user coverage, GPU
+      Figure 1: Overall architecture of OrbitWiz
+                                                                   die temperature, and LLM token throughput. The module
+   The asset database provides a library of major SDC com-         also allows users to define additional metrics for specific
+ponents following the SimReady specification [20]. The ge-         evaluations.
+ometry of each component is modeled according to the public
+reference design and generated as USD files. Each component        3   Demonstration
+carries physical attributes including mass, thermal capacity,      We implemented the developed OrbitWiz on a Windows 11
+conductance, absorptivity, and emissivity.                         desktop equipped with an AMD Ryzen 5 8400F CPU (6 cores,
+   The utility module implement a coupled system dy-               12 threads), 32 GB of RAM, and an NVIDIA GeForce RTX
+namic model of the SDC. All critical sub-models are pro-           5060 GPU (8 GB VRAM).
+vided, including orbit, communication, computing, power,              The coupled system dynamic model is validated against
+and thermal. The orbit sub-model performs high-precision           established simulators or measurements on real hardwares.
+orbit propagation and provides the solar ephemeris, consist-       The orbit dynamics model is compared with the GMAT [15]
+ing the basis for eclipse prediction and illumination analysis.    predictions, with errors bounded by 0.017◦ for the Sun di-
+Given the illumination conditions and solar-array configura-       rection, 0.82 s for eclipse-window timing, and 0.91 s for com-
+tion, the power sub-model calculates the time-varying power        munication access-window timing within 24 h. As shown
+available to the GPUs. Given the GPU power dissipation, the        in Figure 3, the token throughput model is compared with
+thermal sub-model predicts the time-varying die tempera-           the real hardware implementations of Qwen2.5-7B-Instruct
+ture by accounting for heat rejection through the radiator         (FP16) on the NVIDIA H200. The prefill and decode are con-
+and the operation of the thermal-control system. The commu-        figurated at batch 2 × 4096 tokens, and 4 with a 32k context,
+nication sub-model uses the propagated orbit to determine          respectively. The error of the token throughput model is
+inter-satellite access windows and the corresponding link          bounded by 2.4% and 4.2% for prefill and decode respectively.
+bandwidth.                                                            Figure 2 compares the V100, A100, H200, and B200 run-
+   The service module extracts the geometric and physical          ning the same Llama-3.3-70B inference workload on the same
+attributes of the user defined SDC to establish dependencies       satellite platform. The H200s and B200s draw more power
+between multiple sub-models, and instantiate the system dy-        and produce more heat than the radiator can reject, so they
+namic model. The system dynamic model is then advanced             reach the 85 °C thermal throttling threshold sooner and are
+jointly to simulate the satellite’s on-orbit operation and eval-   throttled to 40% and 29% utilization. The A100s reach thermal
+uate key metrics. The service module supports hot reloading        balance at 84.4 °C and keeps 85% utilization. The V100s reach
+of configurations by tracing sub-model dependencies and            thermal balance at 41 °C and keeps 69% utilization. Both the
+rebuilding only the affected sub-models. The simulation is         V100s and A100s stay below the thermal throttling thresh-
+then updated without recomputing unaffected sub-models,            old. More detailed experiments results and demonstration
+

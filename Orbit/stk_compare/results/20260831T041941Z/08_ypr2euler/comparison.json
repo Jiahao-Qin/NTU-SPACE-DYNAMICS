@@ -1,0 +1,36 @@
+{
+  "number": 8,
+  "case_id": "AD-001",
+  "function": "YPR2EULER",
+  "title": "Yaw-Pitch-Roll to Euler-Angle Conversion",
+  "status": "Fail",
+  "inputs": {
+    "yaw_deg": 20.0,
+    "pitch_deg": -10.0,
+    "roll_deg": 5.0,
+    "input_sequence": "intrinsic ZYX / STK RPY sequence (active rotation matched)",
+    "output_sequence": "intrinsic XYZ",
+    "quaternion_order": "qx,qy,qz,qw / STK q1,q2,q3,q4"
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\08_ypr2euler\\stk\\attitude_quaternions.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\08_ypr2euler\\stk\\euler_angles.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\08_ypr2euler\\stk\\yaw_pitch_roll.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\08_ypr2euler\\sdtwin\\converted_attitude.csv"
+  ],
+  "metrics": {
+    "euler_xyz_deg": [
+      8.182368100721227,
+      -7.628299684592679,
+      20.98414583226292
+    ],
+    "rotation_angle_error_rad": 0.06928668357257964,
+    "quaternion_convention_mapping": "same"
+  },
+  "acceptance": "equivalent rotation angle error <= 1e-8 rad",
+  "note": "",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\08_ypr2euler\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\08_ypr2euler\\comparison.json"
+}

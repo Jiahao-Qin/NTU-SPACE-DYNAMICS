@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\run_suite.py", line 1483, in run_case
+    result = runner(case, stk, directory)
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\run_suite.py", line 1380, in case_access_propagation
+    outputs = export_access_reference(stk, satellite_path, facility_path, case_dir)
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\run_suite.py", line 1285, in export_access_reference
+    access_path = stk.export_report(
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\stk_connect.py", line 156, in export_report
+    self.command(" ".join(options))
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\stk_connect.py", line 91, in command
+    raise StkConnectError(f"STK returned {decoded!r} for command: {command}")
+stk_connect.StkConnectError: STK returned 'ACC' for command: ReportCreate */Satellite/SDC_ACCESS_PROP Type Export Style "Access" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_20260831\17_access_propagation\stk\access_intervals.csv" AccessObject */Facility/SDC_GROUND

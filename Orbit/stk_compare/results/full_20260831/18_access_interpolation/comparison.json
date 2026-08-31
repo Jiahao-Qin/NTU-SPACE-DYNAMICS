@@ -1,0 +1,20 @@
+{
+  "number": 18,
+  "case_id": "AC-002",
+  "function": "ACCESS INTERPOLATION",
+  "title": "Access State and Event Interpolation",
+  "status": "Blocked",
+  "inputs": {},
+  "stk_data_provider_outputs": [],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\18_access_interpolation\\error.txt"
+  ],
+  "metrics": {
+    "error_type": "StkConnectError",
+    "error": "STK returned '   ' for command: New / */Satellite SDC_ACCESS_INT NoDefault"
+  },
+  "acceptance": "case must execute without infrastructure or provider error",
+  "note": "Execution was blocked; see error.txt.",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\18_access_interpolation\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_20260831\\18_access_interpolation\\comparison.json"
+}

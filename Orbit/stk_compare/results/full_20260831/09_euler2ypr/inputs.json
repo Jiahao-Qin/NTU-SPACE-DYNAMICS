@@ -1,0 +1,9 @@
+{
+  "euler_angles_deg": [
+    15.0,
+    25.0,
+    -35.0
+  ],
+  "sequence": "123 / intrinsic XYZ",
+  "target": "STK Yaw Pitch Roll Data Provider"
+}

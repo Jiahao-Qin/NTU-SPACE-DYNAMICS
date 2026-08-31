@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\run_suite.py", line 1483, in run_case
+    result = runner(case, stk, directory)
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\run_suite.py", line 1422, in case_access_interpolation
+    satellite_path, facility_path = create_access_objects(stk, "SDC_ACCESS_INT")
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\run_suite.py", line 1263, in create_access_objects
+    satellite_path = create_satellite_cartesian(
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\run_suite.py", line 220, in create_satellite_cartesian
+    stk.command(f"New / */Satellite {name} NoDefault")
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\stk_connect.py", line 91, in command
+    raise StkConnectError(f"STK returned {decoded!r} for command: {command}")
+stk_connect.StkConnectError: STK returned '   ' for command: New / */Satellite SDC_ACCESS_INT NoDefault

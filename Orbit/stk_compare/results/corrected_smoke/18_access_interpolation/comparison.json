@@ -1,0 +1,62 @@
+{
+  "number": 18,
+  "case_id": "AC-002",
+  "function": "ACCESS INTERPOLATION",
+  "title": "Access State and Event Interpolation",
+  "status": "Pass",
+  "inputs": {
+    "scenario": "Scenario6",
+    "epoch_utc": "2026-08-17T04:00:00+00:00",
+    "stop_utc": "2026-08-18T04:00:00+00:00",
+    "satellite_initial_elements": {
+      "semi_major_axis_m": 7000000.0,
+      "eccentricity": 0.001,
+      "inclination_rad": 1.710422666954443,
+      "raan_rad": 0.6981317007977318,
+      "argument_of_periapsis_rad": 0.5235987755982988,
+      "anomaly_rad": 0.17453292519943295,
+      "epoch": "2026-08-17T04:00:00+00:00"
+    },
+    "propagator": "TwoBody",
+    "ground_station_geodetic_deg_m": [
+      1.3521,
+      103.8198,
+      0.0
+    ],
+    "minimum_elevation_deg": 10.0,
+    "sensor_half_angle_deg": 180.0,
+    "stk_access": {
+      "max_step_s": 60.0,
+      "min_step_s": 0.01,
+      "time_convergence_s": 0.01,
+      "events_based_on_samples": false,
+      "aberration": "None",
+      "light_time": "Off/Transpond"
+    },
+    "sdtwin": {
+      "coarse_ephemeris_step_s": 300.0,
+      "interpolator": "CubicHermiteSpline using position and velocity",
+      "scan_step_s": 20.0,
+      "boundary_tolerance_s": 0.01
+    }
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\corrected_smoke\\18_access_interpolation\\stk\\access_intervals.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\corrected_smoke\\18_access_interpolation\\stk\\aer_during_access.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\corrected_smoke\\18_access_interpolation\\sdtwin\\coarse_ephemeris.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\corrected_smoke\\18_access_interpolation\\sdtwin\\access_intervals.csv"
+  ],
+  "metrics": {
+    "stk_interval_count": 3,
+    "sdtwin_interval_count": 3,
+    "interval_count_match": true,
+    "max_boundary_error_s": 0.111027,
+    "max_duration_error_s": 0.21015399999998863
+  },
+  "acceptance": "same interval count and each interpolated boundary <= 0.2 s from STK",
+  "note": "",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\corrected_smoke\\18_access_interpolation\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\corrected_smoke\\18_access_interpolation\\comparison.json"
+}

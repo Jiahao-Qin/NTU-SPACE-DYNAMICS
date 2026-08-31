@@ -1,0 +1,5 @@
+Unload / */Satellite/SDC_SGP4
+New / */Satellite SDC_SGP4 NoDefault
+SetState */Satellite/SDC_SGP4 SGP4 "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" 60 99999 TLESource DefineElements Source Elements OrbitEpochYYDDD 26229.16666667 ElementSet 15.5 0.0005 51.6 30 40 10 0 IntlDesignator 26001A MeanMotionDot 0 MeanMotionDotDot 0
+ReportCreate */Satellite/SDC_SGP4 Type Export Style "TEMEofDate Position Velocity" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_20260831\03_sgp4\stk\teme_state.csv" TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" TimeStep 60
+Unload / */Satellite/SDC_SGP4

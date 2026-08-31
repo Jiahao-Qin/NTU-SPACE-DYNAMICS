@@ -1,0 +1,8 @@
+{
+  "yaw_deg": 20.0,
+  "pitch_deg": -10.0,
+  "roll_deg": 5.0,
+  "input_sequence": "intrinsic ZYX / STK YPR",
+  "output_sequence": "intrinsic XYZ",
+  "quaternion_order": "qx,qy,qz,qw / STK q1,q2,q3,q4"
+}

@@ -1,0 +1,50 @@
+{
+  "number": 11,
+  "case_id": "SE-004",
+  "function": "SUN INTENSITY",
+  "title": "Solar Intensity and Eclipse Factor",
+  "status": "Fail",
+  "inputs": {
+    "satellite": "Satellite1",
+    "step_s": 300.0,
+    "solar_constant_sdtwin_w_m2": 1361.0,
+    "distance_scaling": "inverse square",
+    "eclipse_model_sdtwin": "solar disc occulted by WGS-84 oblate ellipsoid",
+    "stk_native_provider": "Solar Intensity (illumination percentage, 0 to 100)",
+    "stk_custom_report": "SDCTwin Solar Intensity",
+    "stk_unobstructed_formula": "1361 * (149597870700 / apparent_sun_range_m)^2",
+    "stk_irradiance_formula": "illumination_percent * unobstructed_irradiance / 100"
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\solar_fix_validation\\11_sun_intensity\\stk\\satellite_j2000.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\solar_fix_validation\\11_sun_intensity\\stk\\sun_vector_j2000.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\solar_fix_validation\\11_sun_intensity\\stk\\solar_intensity_native.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\solar_fix_validation\\11_sun_intensity\\stk\\solar_intensity_custom.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\solar_fix_validation\\11_sun_intensity\\sdtwin\\solar_intensity.csv"
+  ],
+  "metrics": {
+    "sample_count": 289,
+    "max_illumination_error_percentage_points": 0.11923196455076379,
+    "rms_illumination_error_percentage_points": 0.007013644973574341,
+    "max_irradiance_error_w_m2": 1.5346955030863683,
+    "max_unobstructed_irradiance_error_w_m2": 0.05549288894917481,
+    "stk_umbra_samples": 102,
+    "sdtwin_umbra_samples": 102,
+    "stk_penumbra_samples": 1,
+    "sdtwin_penumbra_samples": 1,
+    "sdtwin_irradiance_range_w_m2": [
+      0.0,
+      1328.2220470453794
+    ],
+    "stk_irradiance_range_w_m2": [
+      0.0,
+      1328.23901052
+    ]
+  },
+  "acceptance": "illumination <= 0.25 percentage point, irradiance <= 2 W/m^2, unobstructed irradiance <= 0.05 W/m^2, and identical sampled umbra/penumbra counts",
+  "note": "",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\solar_fix_validation\\11_sun_intensity\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\solar_fix_validation\\11_sun_intensity\\comparison.json"
+}

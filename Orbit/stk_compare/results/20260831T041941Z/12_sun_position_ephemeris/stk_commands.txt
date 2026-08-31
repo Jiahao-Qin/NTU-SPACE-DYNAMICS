@@ -1,0 +1,2 @@
+ReportCreate */Satellite/Satellite1 Type Export Style "J2000 Position Velocity" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\20260831T041941Z\12_sun_position_ephemeris\stk\satellite_j2000.csv" TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" TimeStep 300
+ReportCreate */Satellite/Satellite1 Type Export Style "Sun Vector J2000" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\20260831T041941Z\12_sun_position_ephemeris\stk\sun_vector_j2000.csv" TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" TimeStep 300

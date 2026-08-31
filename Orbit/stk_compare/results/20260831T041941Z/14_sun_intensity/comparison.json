@@ -1,0 +1,37 @@
+{
+  "number": 14,
+  "case_id": "SE-004",
+  "function": "SUN INTENSITY",
+  "title": "Solar Intensity and Eclipse Factor",
+  "status": "Fail",
+  "inputs": {
+    "satellite": "Satellite1",
+    "step_s": 300.0,
+    "solar_constant_sdtwin_w_m2": 1361.0,
+    "distance_scaling": "inverse square",
+    "eclipse_model_sdtwin": "conical visible-disc fraction",
+    "stk_provider": "Solar Intensity (illumination percentage, 0 to 100)"
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\14_sun_intensity\\stk\\satellite_j2000.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\14_sun_intensity\\stk\\sun_vector_j2000.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\14_sun_intensity\\stk\\solar_intensity.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\14_sun_intensity\\sdtwin\\solar_intensity.csv"
+  ],
+  "metrics": {
+    "sample_count": 289,
+    "max_illumination_error_percentage_points": 87.73750628547505,
+    "stk_eclipse_samples": 102,
+    "sdtwin_eclipse_samples": 102,
+    "sdtwin_irradiance_range_w_m2": [
+      0.0,
+      1328.2220470453794
+    ]
+  },
+  "acceptance": "illumination error <= 1 percentage point and identical sampled eclipse classification",
+  "note": "",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\14_sun_intensity\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\14_sun_intensity\\comparison.json"
+}

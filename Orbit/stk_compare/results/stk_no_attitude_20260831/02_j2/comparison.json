@@ -1,0 +1,52 @@
+{
+  "number": 2,
+  "case_id": "OD-002",
+  "function": "J2",
+  "title": "J2-Perturbed Orbit Propagation",
+  "status": "Pass",
+  "inputs": {
+    "scenario": "Scenario6 (already open; not recreated or saved)",
+    "epoch_utc": "2026-08-17T04:00:00+00:00",
+    "stop_utc": "2026-08-18T04:00:00+00:00",
+    "output_step_s": 30.0,
+    "initial_elements": {
+      "semi_major_axis_m": 7000000.0,
+      "eccentricity": 0.001,
+      "inclination_rad": 1.710422666954443,
+      "raan_rad": 0.6981317007977318,
+      "argument_of_periapsis_rad": 0.5235987755982988,
+      "anomaly_rad": 0.17453292519943295,
+      "epoch": "2026-08-17T04:00:00+00:00"
+    },
+    "initial_state_assignment": "The same Cartesian state generated from initial_elements is assigned to both models",
+    "stk_propagator": "J2Perturbation",
+    "stk_configuration": "Cartesian J2Perturbation; Osculating ellipse option; Inertial propagation frame; 30 s output step",
+    "sdtwin_propagator": "J2Propagator: first-order analytical secular J2 model",
+    "sdtwin_constants": {
+      "mu_m3_s2": 398600441800000.0,
+      "equatorial_radius_m": 6378137.0,
+      "j2": 0.00108262668
+    },
+    "frame": "STK ICRF and SDCTwin GCRS (axes treated as aligned)"
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\02_j2\\stk\\state.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\02_j2\\stk\\propagator_inputs.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\02_j2\\sdtwin\\state.csv"
+  ],
+  "metrics": {
+    "sample_count": 2881,
+    "max_position_error_m": 0.6604519941354305,
+    "rms_position_error_m": 0.3751703687811078,
+    "final_position_error_m": 0.6600986427243123,
+    "max_velocity_error_m_s": 0.0013616121542758771,
+    "rms_velocity_error_m_s": 0.0006367706966427305,
+    "final_velocity_error_m_s": 0.0008592434058417764
+  },
+  "acceptance": "max position error <= 100 m and max velocity error <= 0.1 m/s",
+  "note": "Both paths use a first-order analytical secular J2 formulation. The small residual includes the documented STK/SDCTwin central-body constant difference and six-decimal STK state-provider quantization.",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\02_j2\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\02_j2\\comparison.json"
+}

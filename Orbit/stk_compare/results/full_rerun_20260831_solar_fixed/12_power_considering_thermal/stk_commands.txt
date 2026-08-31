@@ -1,0 +1,27 @@
+ReportCreate */Satellite/Satellite1 Type Export Style "J2000 Position Velocity" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_rerun_20260831_solar_fixed\12_power_considering_thermal\stk\satellite_j2000.csv" TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" TimeStep 300
+ReportCreate */Satellite/Satellite1 Type Export Style "Sun Vector J2000" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_rerun_20260831_solar_fixed\12_power_considering_thermal\stk\sun_vector_j2000.csv" TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" TimeStep 300
+ReportCreate */Satellite/Satellite1 Type Export Style "Solar Intensity" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_rerun_20260831_solar_fixed\12_power_considering_thermal\stk\solar_intensity_native.csv" TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" TimeStep 300
+CalculationTool_R * Exists "Satellite/Satellite1 SDC_CMP_Irradiance Scalar Calculation"
+CalculationTool_R * Exists "Satellite/Satellite1 SDC_CMP_UnobstructedIrradiance Scalar Calculation"
+CalculationTool_R * Exists "Satellite/Satellite1 SDC_CMP_SunRange Scalar Calculation"
+CalculationTool_R * Exists "Satellite/Satellite1 SDC_CMP_IlluminationPercent Scalar Calculation"
+CalculationTool_R * Exists "Satellite/Satellite1 SDC_CMP_ApparentSun Parameter Set"
+CalculationTool * Satellite/Satellite1 Create "Parameter Set" SDC_CMP_ApparentSun "Vector" Vector "Satellite/Satellite1 Sun" ReferenceAxes "Satellite/Satellite1 J2000"
+CalculationTool * Satellite/Satellite1 Create "Scalar Calculation" SDC_CMP_IlluminationPercent "Data Element" DataElement "Solar Intensity-Intensity"
+CalculationTool * Satellite/Satellite1 Create "Scalar Calculation" SDC_CMP_SunRange "Vector Magnitude" InputVector "Satellite/Satellite1 Sun"
+CalculationTool * Satellite/Satellite1 Create "Scalar Calculation" SDC_CMP_UnobstructedIrradiance "Custom Inline Script" ScriptType JScript ValueFunction "1361.0*(149597870700.0/x1)*(149597870700.0/x1)" Arguments Add 1 "Satellite/Satellite1 SDC_CMP_SunRange" Dimension Custom
+CalculationTool * Satellite/Satellite1 Create "Scalar Calculation" SDC_CMP_Irradiance "Custom Inline Script" ScriptType JScript ValueFunction "x1*x2/100.0" Arguments Add 2 "Satellite/Satellite1 SDC_CMP_IlluminationPercent" "Satellite/Satellite1 SDC_CMP_UnobstructedIrradiance" Dimension Custom
+ReportStyle * Load "E:\MyProject\NTU_Space_Data_Center\stk_compare\styles\SDCTwin Solar Intensity.rst"
+ReportStyle * Load "E:\MyProject\NTU_Space_Data_Center\stk_compare\styles\SDCTwin Apparent Sun J2000.rst"
+ReportCreate */Satellite/Satellite1 Type Export Style "SDCTwin Apparent Sun J2000" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_rerun_20260831_solar_fixed\12_power_considering_thermal\stk\apparent_sun_vector_j2000.csv" TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" TimeStep 300
+ReportCreate */Satellite/Satellite1 Type Export Style "SDCTwin Solar Intensity" File "E:\MyProject\NTU_Space_Data_Center\stk_compare\results\full_rerun_20260831_solar_fixed\12_power_considering_thermal\stk\solar_intensity_custom.csv" TimePeriod "17 Aug 2026 04:00:00.000" "18 Aug 2026 04:00:00.000" TimeStep 300
+CalculationTool_R * Exists "Satellite/Satellite1 SDC_CMP_Irradiance Scalar Calculation"
+CalculationTool * Satellite/Satellite1 Delete "Scalar Calculation" SDC_CMP_Irradiance
+CalculationTool_R * Exists "Satellite/Satellite1 SDC_CMP_UnobstructedIrradiance Scalar Calculation"
+CalculationTool * Satellite/Satellite1 Delete "Scalar Calculation" SDC_CMP_UnobstructedIrradiance
+CalculationTool_R * Exists "Satellite/Satellite1 SDC_CMP_SunRange Scalar Calculation"
+CalculationTool * Satellite/Satellite1 Delete "Scalar Calculation" SDC_CMP_SunRange
+CalculationTool_R * Exists "Satellite/Satellite1 SDC_CMP_IlluminationPercent Scalar Calculation"
+CalculationTool * Satellite/Satellite1 Delete "Scalar Calculation" SDC_CMP_IlluminationPercent
+CalculationTool_R * Exists "Satellite/Satellite1 SDC_CMP_ApparentSun Parameter Set"
+CalculationTool * Satellite/Satellite1 Delete "Parameter Set" SDC_CMP_ApparentSun

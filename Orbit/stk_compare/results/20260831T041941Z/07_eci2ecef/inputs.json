@@ -1,0 +1,7 @@
+{
+  "epoch_utc": "2026-08-17T04:00:00+00:00",
+  "source": "STK Inertial/ICRF state exported at the same epoch",
+  "target": "STK Fixed versus SDCTwin ITRS",
+  "earth_orientation": "Scenario6 EOP-v1.1.txt versus Astropy bundled IERS table",
+  "velocity_transport": "included by both paths"
+}

@@ -1,0 +1,34 @@
+{
+  "number": 12,
+  "case_id": "SE-002",
+  "function": "SUN POSITION EPHEMERIS",
+  "title": "Ephemeris-Based Sun Position",
+  "status": "Pass",
+  "inputs": {
+    "scenario": "Scenario6",
+    "reference_object": "Satellite1",
+    "epoch_utc": "2026-08-17T04:00:00+00:00",
+    "stop_utc": "2026-08-18T04:00:00+00:00",
+    "step_s": 300.0,
+    "stk_sun_vector": "Satellite-to-Sun J2000 Data Provider; satellite J2000 position added to obtain geocentric vector",
+    "sdtwin_model": "Astropy offline builtin ephemeris (geometric Earth-to-Sun)"
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\12_sun_position_ephemeris\\stk\\satellite_j2000.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\12_sun_position_ephemeris\\stk\\sun_vector_j2000.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\12_sun_position_ephemeris\\sdtwin\\geocentric_sun.csv"
+  ],
+  "metrics": {
+    "sample_count": 289,
+    "max_direction_error_deg": 0.005631128081562304,
+    "rms_direction_error_deg": 0.005630813303160128,
+    "max_distance_error_km": 175.2999945678711,
+    "rms_distance_error_km": 173.4703476603683
+  },
+  "acceptance": "max Sun direction error <= 0.01 deg",
+  "note": "Distance is reported diagnostically; direction is the operational acceptance metric.",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\12_sun_position_ephemeris\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\12_sun_position_ephemeris\\comparison.json"
+}

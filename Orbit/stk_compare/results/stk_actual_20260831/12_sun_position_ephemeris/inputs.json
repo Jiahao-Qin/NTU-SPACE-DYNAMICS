@@ -1,0 +1,9 @@
+{
+  "scenario": "Scenario6",
+  "reference_object": "Satellite1",
+  "epoch_utc": "2026-08-17T04:00:00+00:00",
+  "stop_utc": "2026-08-18T04:00:00+00:00",
+  "step_s": 300.0,
+  "stk_sun_vector": "Satellite-to-Sun J2000 Data Provider; satellite J2000 position added to obtain geocentric vector",
+  "sdtwin_model": "Astropy offline builtin ephemeris (geometric Earth-to-Sun)"
+}

@@ -1,0 +1,11 @@
+{
+  "requested_api": "ntu_space_dynamics.euler_to_ypr",
+  "available": false,
+  "available_related_api": "euler_to_dcm",
+  "input_euler_deg": [
+    15.0,
+    25.0,
+    -35.0
+  ],
+  "sequence": "123 / XYZ"
+}

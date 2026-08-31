@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\run_suite.py", line 1483, in run_case
+    result = runner(case, stk, directory)
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\run_suite.py", line 617, in case_rv2oe
+    "argp": find_column("argument of perigee"),
+  File "E:\MyProject\NTU_Space_Data_Center\stk_compare\run_suite.py", line 611, in find_column
+    raise RuntimeError(f"Could not find {terms} in STK headers: {headers}")
+RuntimeError: Could not find ('argument of perigee',) in STK headers: ['Time (UTCG)', 'Semi-major Axis (km)', 'Eccentricity', 'Inclination (deg)', 'RAAN (deg)', 'Arg of Perigee (deg)', 'True Anomaly (deg)', 'Mean Anomaly (deg)']

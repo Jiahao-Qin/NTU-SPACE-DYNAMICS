@@ -1,0 +1,53 @@
+{
+  "number": 10,
+  "case_id": "AD-003",
+  "function": "EULERDYNAMICS",
+  "title": "Rigid-Body Euler Dynamics",
+  "status": "Pass",
+  "inputs": {
+    "inertia_kg_m2": [
+      10.0,
+      10.0,
+      10.0
+    ],
+    "torque_body_nm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_quaternion_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "initial_rate_rad_s": [
+      0.0,
+      0.0,
+      0.017453292519943295
+    ],
+    "stk_spin_rate_rpm": 0.16666666666666666,
+    "duration_s": 600.0,
+    "step_s": 10.0,
+    "stk_reference": "native Spinning attitude profile, dynamically equivalent for spherical inertia and zero torque"
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\10_eulerdynamics\\stk\\attitude_quaternions.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\10_eulerdynamics\\stk\\euler_angles.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\10_eulerdynamics\\stk\\yaw_pitch_roll.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\10_eulerdynamics\\sdtwin\\attitude.csv"
+  ],
+  "metrics": {
+    "sample_count": 61,
+    "max_attitude_angle_error_rad": 1.1755873515198413e-06,
+    "rms_attitude_angle_error_rad": 5.719495643734112e-07,
+    "quaternion_norm_max_error": 1.1102230246251565e-16,
+    "quaternion_convention_mapping": "same"
+  },
+  "acceptance": "max equivalent attitude error <= 2e-6 rad (consistent with six-decimal STK quaternion export)",
+  "note": "",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\10_eulerdynamics\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_actual_20260831\\10_eulerdynamics\\comparison.json"
+}

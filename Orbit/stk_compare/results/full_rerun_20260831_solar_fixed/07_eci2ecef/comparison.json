@@ -1,0 +1,34 @@
+{
+  "number": 7,
+  "case_id": "CV-003",
+  "function": "ECI2ECEF",
+  "title": "ECI to ECEF Coordinate Transformation",
+  "status": "Pass",
+  "inputs": {
+    "epoch_utc": "2026-08-17T04:00:00+00:00",
+    "source": "STK Inertial/ICRF state exported at the same epoch",
+    "target": "STK Fixed versus SDCTwin ITRS",
+    "earth_orientation": "Scenario6 EOP-v1.1.txt versus Astropy bundled IERS table",
+    "velocity_transport": "included by both paths"
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_rerun_20260831_solar_fixed\\07_eci2ecef\\stk\\inertial.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_rerun_20260831_solar_fixed\\07_eci2ecef\\stk\\fixed.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_rerun_20260831_solar_fixed\\07_eci2ecef\\sdtwin\\itrs.csv"
+  ],
+  "metrics": {
+    "sample_count": 1,
+    "max_position_error_m": 6.323126343573852,
+    "rms_position_error_m": 6.323126343573852,
+    "final_position_error_m": 6.323126343573852,
+    "max_velocity_error_m_s": 0.008589174419237466,
+    "rms_velocity_error_m_s": 0.008589174419237466,
+    "final_velocity_error_m_s": 0.008589174419237466
+  },
+  "acceptance": "position <= 10 m and velocity <= 0.01 m/s",
+  "note": "",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_rerun_20260831_solar_fixed\\07_eci2ecef\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\full_rerun_20260831_solar_fixed\\07_eci2ecef\\comparison.json"
+}

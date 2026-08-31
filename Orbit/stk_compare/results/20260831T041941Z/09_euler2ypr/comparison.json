@@ -1,0 +1,31 @@
+{
+  "number": 9,
+  "case_id": "AD-002",
+  "function": "EULER2YPR",
+  "title": "Euler-Angle to Yaw-Pitch-Roll Conversion",
+  "status": "Fail",
+  "inputs": {
+    "euler_angles_deg": [
+      15.0,
+      25.0,
+      -35.0
+    ],
+    "sequence": "123 / intrinsic XYZ",
+    "target": "STK Yaw Pitch Roll Data Provider"
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\09_euler2ypr\\stk\\attitude_quaternions.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\09_euler2ypr\\stk\\euler_angles.csv",
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\09_euler2ypr\\stk\\yaw_pitch_roll.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\09_euler2ypr\\sdtwin\\api_check.json"
+  ],
+  "metrics": {
+    "sdtwin_euler_to_ypr_api_available": false
+  },
+  "acceptance": "public EULER2YPR API exists and reproduces the STK equivalent rotation",
+  "note": "The current package exposes euler_to_dcm and ypr_to_euler but does not expose an euler_to_ypr function; the STK reference export was generated successfully.",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\09_euler2ypr\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\20260831T041941Z\\09_euler2ypr\\comparison.json"
+}

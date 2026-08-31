@@ -1,0 +1,40 @@
+{
+  "number": 5,
+  "case_id": "CV-001",
+  "function": "OE2RV",
+  "title": "Orbital Elements to Position and Velocity",
+  "status": "Pass",
+  "inputs": {
+    "elements": {
+      "semi_major_axis_m": 7000000.0,
+      "eccentricity": 0.001,
+      "inclination_rad": 1.710422666954443,
+      "raan_rad": 0.6981317007977318,
+      "argument_of_periapsis_rad": 0.5235987755982988,
+      "anomaly_rad": 0.17453292519943295,
+      "epoch": "2026-08-17T04:00:00+00:00"
+    },
+    "anomaly_definition": "SDCTwin true anomaly 10 deg; converted to STK mean anomaly",
+    "stk_axes": "J2000",
+    "units": "m, m/s, rad in SDCTwin; km, km/s, deg in STK provider"
+  },
+  "stk_data_provider_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\05_oe2rv\\stk\\j2000_state.csv"
+  ],
+  "sdtwin_outputs": [
+    "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\05_oe2rv\\sdtwin\\oe2rv.csv"
+  ],
+  "metrics": {
+    "sample_count": 1,
+    "max_position_error_m": 0.00045092326846437697,
+    "rms_position_error_m": 0.00045092326846437697,
+    "final_position_error_m": 0.00045092326846437697,
+    "max_velocity_error_m_s": 0.0004489025687848402,
+    "rms_velocity_error_m_s": 0.0004489025687848402,
+    "final_velocity_error_m_s": 0.0004489025687848402
+  },
+  "acceptance": "position <= 0.01 m and velocity <= 0.001 m/s (STK CSV velocity precision is 1e-6 km/s)",
+  "note": "",
+  "stk_commands_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\05_oe2rv\\stk_commands.txt",
+  "result_file": "E:\\MyProject\\NTU_Space_Data_Center\\stk_compare\\results\\stk_no_attitude_20260831\\05_oe2rv\\comparison.json"
+}

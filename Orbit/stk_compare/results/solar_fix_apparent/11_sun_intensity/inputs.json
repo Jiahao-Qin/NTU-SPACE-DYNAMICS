@@ -1,0 +1,11 @@
+{
+  "satellite": "Satellite1",
+  "step_s": 300.0,
+  "solar_constant_sdtwin_w_m2": 1361.0,
+  "distance_scaling": "inverse square",
+  "eclipse_model_sdtwin": "solar disc occulted by WGS-84 oblate ellipsoid",
+  "stk_native_provider": "Solar Intensity (illumination percentage, 0 to 100)",
+  "stk_custom_report": "SDCTwin Solar Intensity",
+  "stk_unobstructed_formula": "1361 * (149597870700 / apparent_sun_range_m)^2",
+  "stk_irradiance_formula": "illumination_percent * unobstructed_irradiance / 100"
+}
